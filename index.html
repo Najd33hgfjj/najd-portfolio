@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Najd Kchaou</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<script src="main.js"></script>
+<style>
+/* === Reset & Global === */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Roboto',sans-serif;}
+body{overflow-x:hidden;background:#0d0d1a;color:#fff;}
+
+/* === Header === */
+header{position:sticky;top:0;z-index:1000;background:rgba(13,13,26,0.85);display:flex;justify-content:space-between;align-items:center;padding:20px 50px;}
+header h1{color:#f39c12;}
+nav a{color:#fff;margin-left:20px;text-decoration:none;font-weight:bold;transition:0.3s;}
+nav a:hover{color:#f39c12;}
+
+/* === Background Hero === */
+#home{
+  position:relative;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
+}
+#home h2{font-size:48px;margin-bottom:20px;animation:fadeIn 2s ease;}
+#home p{font-size:24px;margin-bottom:30px;animation:fadeIn 2s 1s ease forwards;opacity:0;}
+#home button{padding:15px 30px;font-size:18px;background:#f39c12;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:0.3s;}
+#home button:hover{transform:scale(1.1);box-shadow:0 0 20px #f39c12;}
+
+/* === Animated Bubbles Background === */
+.bubble{
+  position:absolute;
+  border-radius:50%;
+  background: rgba(243,156,18,0.5);
+  animation:float 15s linear infinite;
+}
+@keyframes float{
+  0% { transform: translateY(100vh) translateX(0) scale(1);}
+  50%{ transform: translateY(50vh) translateX(100px) scale(1.2);}
+  100%{ transform: translateY(-10vh) translateX(-100px) scale(1);}
+}
+@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px);}100%{opacity:1;transform:translateY(0);}}
+
+/* === Sections === */
+section{padding:100px 50px;max-width:1200px;margin:auto;}
+h2{text-align:center;margin-bottom:50px;color:#f39c12;}
+
+/* === About / Skills === */
+.skills{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.skills div{
+  background:rgba(243,156,18,0.1);
+  padding:20px 40px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(243,156,18,0.3);
+  transition:0.3s;
+}
+.skills div:hover{transform:translateY(-10px) scale(1.05);box-shadow:0 0 40px #f39c12;}
+
+/* === Portfolio Slider === */
+.portfolio-slider{display:flex;overflow-x:auto;gap:20px;scroll-behavior:smooth;padding-bottom:20px;}
+.portfolio-slider::-webkit-scrollbar{display:none;}
+.portfolio-item{
+  min-width:300px;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 0 20px rgba(243,156,18,0.3);
+  transition:0.3s;
+}
+.portfolio-item img{width:100%;height:200px;object-fit:cover;transition:0.3s;}
+.portfolio-item:hover img{transform:scale(1.1);}
+.portfolio-item h3{text-align:center;padding:15px;background:rgba(13,13,26,0.7);}
+
+/* === Top Devs === */
+.top-devs{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.top-dev{background:rgba(243,156,18,0.1);border-radius:15px;overflow:hidden;width:200px;transition:0.3s;cursor:pointer;}
+.top-dev img{width:100%;height:200px;object-fit:cover;}
+.top-dev h4{text-align:center;padding:10px;}
+.top-dev:hover{transform:scale(1.05);box-shadow:0 0 30px #f39c12;}
+
+/* === Contact === */
+#contact form{max-width:600px;margin:auto;display:flex;flex-direction:column;}
+#contact input,#contact textarea{padding:10px;margin-bottom:20px;border-radius:5px;border:1px solid #ccc;}
+#contact button{padding:10px;border:none;background:#f39c12;color:#fff;cursor:pointer;border-radius:5px;transition:0.3s;}
+#contact button:hover{transform:scale(1.05);box-shadow:0 0 20px #f39c12;}
+
+/* === Footer === */
+footer{text-align:center;padding:20px;background:#1e1e2f;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Najd Kchaou</h1>
+<nav>
+<a href="#home">Accueil</a>
+<a href="#about">À propos</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#top">Top Devs</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- === Hero Section === -->
+<section id="home">
+<h2 id="typing">Bonjour, je suis Najd</h2>
+<p>Graphic Designer & Front-End Developer</p>
+<button>Télécharger CV</button>
+<!-- Animated Bubbles -->
+<div class="bubble" style="width:50px;height:50px;left:10%;animation-duration:12s;"></div>
+<div class="bubble" style="width:30px;height:30px;left:50%;animation-duration:18s;"></div>
+<div class="bubble" style="width:40px;height:40px;left:80%;animation-duration:15s;"></div>
+<div class="bubble" style="width:60px;height:60px;left:30%;animation-duration:20s;"></div>
+<div class="bubble" style="width:25px;height:25px;left:70%;animation-duration:22s;"></div>
+</section>
+
+<!-- === About Section === -->
+<section id="about">
+<h2>À propos de moi</h2>
+<p>Je crée des designs modernes et des interfaces web interactives. Je maîtrise HTML, CSS, JavaScript, React, Figma, Photoshop et bien d'autres technologies.</p>
+<div class="skills">
+<div>HTML</div>
+<div>CSS</div>
+<div>JavaScript</div>
+<div>React</div>
+<div>Figma</div>
+<div>Photoshop</div>
+</div>
+</section>
+
+<!-- === Portfolio Section === -->
+<section id="portfolio">
+<h2>Mes Projets</h2>
+<div class="portfolio-slider">
+<div class="portfolio-item"><iframe src="https://najdkchaou6-design.github.io/international-imporex-1/" id="projet 1" frameborder="0"></iframe><h3>Projet 1</h3></div>
+<div class="portfolio-item"><img src="téléchargement (1).png" alt=""><h3>Projet 2</h3></div>
+<div class="portfolio-item"><img src="téléchargement (2).png" alt=""><h3>Projet 3</h3></div>
+<div class="portfolio-item"><img src="téléchargement (3).png" alt=""><h3>Projet 4</h3></div>
+<div class="portfolio-item"><img src="téléchargement (4).png" alt=""><h3>Projet 5</h3></div>
+<div class="portfolio-item"><img src="téléchargement .jpeg" alt=""><h3>Projet 6</h3></div>
+
+
+
+
+
+</div>
+</section>
+
+<!-- === Top Devs Section === -->
+<section id="top">
+<h2>Top Front-End Dev Inspiration</h2>
+<div class="top-devs">
+<div class="top-dev"><img src="téléchargement.png" alt="Dev 1"><h4>Chris Coyier</h4></div>
+<div class="top-dev"><img src="4668cc03b970b22904b18c746577bba8.jpg" alt="Dev 2"><h4>Brad Frost</h4></div>
+<div class="top-dev"><img src="8017fba367978ce4846c9f0c7d6be585.jpg" alt="Dev 3"><h4>Lea Verou</h4></div>
+<div class="top-dev"><img src="a0bbfcf435aef827455be127f948a758.jpg" alt="Dev 4"><h4>Sarah Drasner</h4></div>
+<div class="top-dev"><img src="c699c918cf736e8efeaa6c55b031ef6d.jpg" alt="Dev 5"><h4>Wes Bos</h4></div>
+<div class="top-dev"><img src="de85de7e73c04dbdeaa96bd5c2f6e23b.jpg" alt="Dev 6"><h4>Jenn Schiffer</h4></div>
+
+
+</div>
+</section>
+
+<!-- === Contact Section === -->
+<section id="contact">
+<h2>Contactez-moi</h2>
+<form>
+<input type="text" placeholder="Votre nom" required>
+<input type="email" placeholder="Votre email" required>
+<textarea rows="5" placeholder="Votre message" required></textarea>
+<button type="submit">Envoyer</button>
+</form>
+</section>
+
+<footer>
+&copy; 2025 Najd Kchaou | <a href="#" style="color:#f39c12;">LinkedIn</a> | <a href="#" style="color:#f39c12;">Dribbble</a>
+</footer>
+
+</body>
+</html>
